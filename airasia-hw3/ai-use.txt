@@ -1,0 +1,18 @@
+Tools Used: Gemini and Chatgpt. 
+
+Prompts used: 
+Copy the pages from hw2 into the corresponding pages in hw3. simplify the nav.php page without having to use the $activePage variables. Create includes/db.php to establish a PDO connection to the SQLite database.
+Use PDO prepared statements for all database queries that receive values from a form or URL parameter.
+Do not place the database connection code separately on every page.
+
+How AI supported my work:
+AI was able to walk me through how to create the database and created the CREATE statements and INSERT statements for the database. I also used AI to help with the coding on the webpage. 
+
+AI suggestion I tested and revised:
+AI made the header use a $pagetitle variable and $activePage variables and I did not deem those necessary as the add-card page would be static. I also revised some of the CSS changes it suggested to keep it consistent with HW2. 
+
+How I verified the final code: 
+
+I skimmed through the code to look for any obvious errors and I tested the application with the tests suggested in the assignment. I also made sure there weren't any pages that were created that were not specified in the HW 
+requirements. I verified the database behavior by created, updating, and deleting different cards and confirmed it was working properly within the database. To do this I navigated into the folder that the database was in
+and I used sqlite3 to use SELECT statements to confirm things are being added correctly. 
