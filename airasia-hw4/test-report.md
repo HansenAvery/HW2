@@ -15,3 +15,12 @@
 | T08 | Invalid Gift Card identifier handling | Navigate to a Gift Card details, update, or delete page using a nonexistent or invalid Gift Card ID. | The application handles the invalid identifier gracefully without displaying another record or causing an application error. | The application handles the invalid identifier gracefully without displaying another record or causing an application error. | [Pass] |
 
 
+Test ID	    Test	            Expected result                                                                 Actual Result                              Status                                                        
+T09	       Admin login	        Admin can log in with bsmith and mysecret.              Admin can log in with bsmith and mysecret.                          PASS
+T10	       Customer login	    Customer can log in with pjones and acrobat.            Customer can log in with pjones and acrobat.                        PASS
+T11	        Invalid login	    Login fails safely with an incorrect username or password.      Login fails safely with an incorrect username or password.  PASS
+T12	        Unauthenticated     page access	A user who is not logged in is redirected to login.php. page access	A user who is not logged in is redirected to login.php. PASS
+T13	        Customer attempts    Admin page access	The Customer is denied access to an Admin only page.    The Customer is denied access to an Admin only page.    PASS  
+T14	        Add Customer	     Admin creates a new customer and the stored password is hashed.    Admin creates a new customer and the stored password is hashed.     PASS
+T15	        Successful redemption	A REDEMPTION record is created and the Customer’s points decrease by the required amount.   A REDEMPTION record is created and the Customer’s points decrease by the required amount.   PASS
+T16	        Insufficient point redemption	No REDEMPTION record is created and the Customer’s points do not change.    No REDEMPTION record is created and the Customer’s points do not change.    PASS

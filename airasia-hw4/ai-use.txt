@@ -1,0 +1,18 @@
+1. Gemini
+
+2. Prompt used
+Create customer-profile.php.
+This page must be accessible to Customer users only.
+The page should display the logged-in customer’s relevant account information in a read only format, including the current available reward points. Use the relationships defined in the requirements document to identify the correct customer and account.
+A Customer must not be able to change a URL parameter to view another customer’s profile or point balance.
+
+
+3. AI supported my work by creating the code used throughout the homework. I provided Gemini with all of the criteria and use case documents to properly account for the requirements. I also used Gemini to 
+help with the testing and used it to run its own tests alongside my tests for further verification. 
+
+4. AI suggested the code for process-redemption.php and I tested that page extensively to ensure it met all the use case requirements and nothing was broken. 
+
+
+5. To verify authentication I attempted to login to accounts without the correct password, and tested random credentials which also did not let me into the application. To verify authorization, I attempted to navigate to
+card-add.php when logged into the customer account in the browser. It redirected me to a 403 "you are not authorized to access this page". To verify redemption behavior I logged into the customer account and attempted to 
+redeem a card with the points that I made available to the customer. I then verified in sqlite3 that the changes were reflected in the database. I checked the database for a REDEMPTION record as well. 
